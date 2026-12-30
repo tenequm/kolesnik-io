@@ -1,5 +1,6 @@
 ---
 title: "I made vector search the default. My agents did better with BM25."
+subtitle: "BM25 found what the agent needed 61% of the time against 37%."
 description: 'I judged all 1,126 searches my agents ran over 63 days, then replayed 90 of them blind. BM25 found what the agent needed 61% of the time against 37%, so I removed the embeddings machinery from the default path.'
 pubDate: 2026-09-08
 draft: false

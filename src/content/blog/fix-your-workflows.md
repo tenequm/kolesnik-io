@@ -1,5 +1,6 @@
 ---
 title: "If you can't fix the models you use, fix your workflows"
+subtitle: "The fixes themselves had created almost half of what the next review caught."
 description: 'Every polish run brought back more issues: 48, then 22 more, then another 10. I traced two sessions back through git history and found the fixes themselves had created almost half of what the next review caught.'
 pubDate: 2026-08-28
 draft: false
